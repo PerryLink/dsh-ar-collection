@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ar-collection-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-ar-collection-hero-zh-light.webp" width="100%" alt="dsh-ar-collection 横幅：左侧是标题与价值句，右侧是提醒 / 催告 / 升级三档催收阶梯和按优先级排好的 4 个客户；金额、张数与下次动作日期取自 quickstart 样例，as_of 2026-06-30">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-zh-light.webp" width="100%" alt="dsh-ar-collection 横幅：左侧是标题与价值句，右侧是提醒 / 催告 / 升级三档催收阶梯和按优先级排好的 4 个客户；金额、张数与下次动作日期取自 quickstart 样例，as_of 2026-06-30">
 </picture>
 
 # dsh-ar-collection
@@ -41,8 +41,8 @@ dsh plugin --profile <profile> add dsh-ar-collection
 > **状态：alpha / 公开合成 / partial / not counted / 非 GA。** 不含客户数据、客户证据，也不作生产可用、法律或审计结论声明。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ar-collection-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ar-collection-flow-v5-light.svg" width="100%" alt="dsh-ar-collection 结构图：只读应收 CSV 与策略参数进入 collection_plan，按 as_of 和 7/15/30 天阶梯把 7 张逾期票分进提醒 / 催告 / 升级三栏，客户按阶梯 → 金额 → 逾期天数排优先级；随后分叉为 collection_plan 报告、collection_letters 的 4 封中文函稿和 collection_export 的 7 行清单 CSV，全部只写本地">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-flow-v5-light.svg" width="100%" alt="dsh-ar-collection 结构图：只读应收 CSV 与策略参数进入 collection_plan，按 as_of 和 7/15/30 天阶梯把 7 张逾期票分进提醒 / 催告 / 升级三栏，客户按阶梯 → 金额 → 逾期天数排优先级；随后分叉为 collection_plan 报告、collection_letters 的 4 封中文函稿和 collection_export 的 7 行清单 CSV，全部只写本地">
 </picture>
 
 ## 适合 / 不适合
@@ -141,9 +141,9 @@ dsh plugin --profile <profile> add dsh-ar-collection
 node samples/quickstart/run.mjs --check
 ```
 
-![dsh-ar-collection quickstart 真实运行输出](docs/assets/quickstart.png)
+![dsh-ar-collection quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/quickstart.png)
 
-![dsh-ar-collection quickstart 真实运行输出](docs/assets/dsh-ar-collection-demo.gif)
+![dsh-ar-collection quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-demo.gif)
 
 *同一段真实运行的动图版本。*
 

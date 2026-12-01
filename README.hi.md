@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ar-collection-hero-en-dark.webp">
-  <img src="docs/assets/dsh-ar-collection-hero-en-light.webp" width="100%" alt="dsh-ar-collection बैनर: बाईं ओर शीर्षक और मूल्य-पंक्तियाँ; दाईं ओर तीन-चरणीय वसूली सीढ़ी (रिमाइंडर / नोटिस / एस्केलेट) और प्राथमिकता क्रम में 4 ग्राहक, quickstart नमूने के आँकड़े और तिथियाँ, as_of 2026-06-30">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-en-light.webp" width="100%" alt="dsh-ar-collection बैनर: बाईं ओर शीर्षक और मूल्य-पंक्तियाँ; दाईं ओर तीन-चरणीय वसूली सीढ़ी (रिमाइंडर / नोटिस / एस्केलेट) और प्राथमिकता क्रम में 4 ग्राहक, quickstart नमूने के आँकड़े और तिथियाँ, as_of 2026-06-30">
 </picture>
 
 # dsh-ar-collection
@@ -41,8 +41,8 @@ dsh plugin --profile <profile> add dsh-ar-collection
 > **स्थिति: alpha / सार्वजनिक-सिंथेटिक / आंशिक / गिनती में नहीं / GA नहीं।** कोई ग्राहक डेटा, ग्राहक साक्ष्य या उत्पादन-तैयारी, कानूनी या ऑडिट दावा नहीं।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ar-collection-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ar-collection-flow-v5-light.svg" width="100%" alt="dsh-ar-collection संरचना: केवल-पढ़ने योग्य प्राप्य CSV और नीति पैरामीटर collection_plan में जाते हैं; 7/15/30 दिन की सीढ़ी 7 अतिदेय फ़्राप्तियों को रिमाइंडर / नोटिस / एस्केलेट कॉलम में बाँटती है और ग्राहकों को चरण, राशि और अतिदेय दिनों से क्रमबद्ध करती है; फिर तीन लोकल आर्टिफ़ैक्ट: योजना रिपोर्ट, 4 चीनी पत्र-ड्राफ़्ट और 7 पंक्तियों वाली वसूली सूची CSV">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-flow-v5-light.svg" width="100%" alt="dsh-ar-collection संरचना: केवल-पढ़ने योग्य प्राप्य CSV और नीति पैरामीटर collection_plan में जाते हैं; 7/15/30 दिन की सीढ़ी 7 अतिदेय फ़्राप्तियों को रिमाइंडर / नोटिस / एस्केलेट कॉलम में बाँटती है और ग्राहकों को चरण, राशि और अतिदेय दिनों से क्रमबद्ध करती है; फिर तीन लोकल आर्टिफ़ैक्ट: योजना रिपोर्ट, 4 चीनी पत्र-ड्राफ़्ट और 7 पंक्तियों वाली वसूली सूची CSV">
 </picture>
 
 ## किसके लिए उपयुक्त / किसके लिए नहीं
@@ -163,9 +163,9 @@ export header: 客户,票号,到期日,金额,阶梯,动作日期
 node samples/quickstart/run.mjs --check
 ```
 
-![dsh-ar-collection quickstart का वास्तविक टर्मिनल आउटपुट](docs/assets/quickstart.png)
+![dsh-ar-collection quickstart का वास्तविक टर्मिनल आउटपुट](https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/quickstart.png)
 
-![dsh-ar-collection quickstart का वास्तविक टर्मिनल आउटपुट](docs/assets/dsh-ar-collection-demo.gif)
+![dsh-ar-collection quickstart का वास्तविक टर्मिनल आउटपुट](https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-demo.gif)
 
 *उसी असली रन का एनिमेटेड संस्करण।*
 
