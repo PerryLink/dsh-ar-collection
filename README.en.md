@@ -11,7 +11,7 @@
 
 A local-only accounts-receivable collection plugin for DeepSeek Harness: it reads the CSV you name, applies a 7/15/30-day reminder ladder, and works out which invoices each customer should be chased for and when — drafts and lists are written only on your own machine.
 
-Last verified on DeepSeek Harness `dsh-v0.2.4-alpha.4` (2026-12-05).
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
