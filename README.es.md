@@ -11,7 +11,7 @@
 
 Un plugin de cobranza puramente local para DeepSeek Harness: lee el CSV que tú indicas, aplica una escalera de recordatorios de 7/15/30 días y calcula qué facturas hay que reclamar a cada cliente y cuándo; los borradores y las listas solo se escriben en tu propia máquina.
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [Instalar](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
