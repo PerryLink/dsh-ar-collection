@@ -8,6 +8,8 @@
 
 # dsh-ar-collection
 
+Current version `0.2.10`.
+
 **Turn a receivables CSV into a prioritized collection plan, Chinese collection-letter drafts and a collection-list CSV — fully local, never online, never sent.**
 
 A local-only accounts-receivable collection plugin for DeepSeek Harness: it reads the CSV you name, applies a 7/15/30-day reminder ladder, and works out which invoices each customer should be chased for and when — drafts and lists are written only on your own machine.
@@ -251,7 +253,7 @@ No. It reads the named CSV, writes only under the two folders below `$DSH_HOME/d
 
 ## Version
 
-`0.2.6` · 85 tests pass (`node --test test/*.test.mjs`).
+`0.2.10` · 85 tests pass (`node --test test/*.test.mjs`).
 
 ## Errors
 

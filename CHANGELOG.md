@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Docs: add the standard `current version` line right after the H1 in all five READMEs (`0.2.10`, matching `package.json`); sync the `## 版本` section value to `0.2.10`.
+
 ## [0.2.10] - 2026-12-13
 
 ### Changed

@@ -8,6 +8,8 @@
 
 # dsh-ar-collection
 
+当前版本 `0.2.10`。
+
 **把应收明细变成按优先级排好的催收计划、中文催收函草稿和催收清单 CSV——全程本地，不联网、不发送。**
 
 面向 DeepSeek Harness 的纯本地应收账款催收插件：读你指定的 CSV，按 7/15/30 天提醒阶梯算清每个客户该催哪几票、什么时候催，草稿与清单只写在你自己的机器上。
@@ -221,7 +223,7 @@ node samples/quickstart/run.mjs --check
 
 ## 版本
 
-`0.2.6` · 85 项测试通过（`node --test test/*.test.mjs`）。
+`0.2.10` · 85 项测试通过（`node --test test/*.test.mjs`）。
 
 ## 错误码
 
