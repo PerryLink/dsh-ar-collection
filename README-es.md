@@ -167,6 +167,8 @@ node samples/quickstart/run.mjs --check
 
 ![Salida de terminal real del quickstart de dsh-ar-collection](https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-demo.gif)
 
+*Mockup ilustrativo: fotogramas renderizados a partir de la salida real del comando; no es una captura de pantalla.*
+
 *La versión animada de la misma ejecución.*
 
 El ejemplo es un libro sintético de 8 filas con 4 clientes y 1 factura liquidada. Cubre los tres escalones (1 `提醒` / 1 `催告` / 2 `升级`), incluye un pago parcial y un nombre de cliente con coma, que ejercita el entrecomillado CSV:
