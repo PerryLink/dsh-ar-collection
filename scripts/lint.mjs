@@ -56,7 +56,7 @@ for (const entry of [
 }
 
 const readmeZh = read('README.md')
-const readme = read('README.en.md')
+const readme = read('README-en.md')
 const troubleshooting = read('TROUBLESHOOTING.md')
 for (const [label, text, patterns] of [
   [
