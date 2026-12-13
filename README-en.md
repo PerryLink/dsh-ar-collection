@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-en-light.webp" width="100%" alt="dsh-ar-collection hero: title and value lines on the left; on the right a remind / notice / escalate dunning ladder and the four priority-ranked customers from the quickstart fixture, as of 2026-06-30">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-tool-card-2026-12-13.png" width="100%" alt="dsh-ar-collection real tool-result card: the collection_plan / collection_letters / collection_export calls expanded in the DeepSeek Harness Web UI, with its input arguments and the genuine output">
 </picture>
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the DeepSeek Harness Web UI rendering the <code>collection_plan / collection_letters / collection_export</code> tool result(s) — the session is a fixture built from this plugin's genuine tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-ar-collection
 
@@ -321,7 +322,7 @@ node --test test/*.test.mjs
 node scripts/gate.mjs
 ```
 
-The README flow diagram is generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) and is safe to re-run; `docs/assets/quickstart.png` is the real `--check` terminal screenshot and is not overwritten by the script.
+Current version `0.2.10` (matches `package.json`). The hero is now a real tool-result-card screenshot, `docs/assets/dsh-ar-collection-tool-card-2026-12-13.png`, captured from the DSH dsh-v0.3.0-rc.1 Web UI rendering the plugin's genuine tool output; the flow diagram and the older hero are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) and are safe to re-run; `docs/assets/quickstart.png` is the real `--check` terminal screenshot and is not overwritten by the script.
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `accounts-receivable`, `collections`, `dunning`, `receivables`, `finance`, `csv`, `perrylink`
 

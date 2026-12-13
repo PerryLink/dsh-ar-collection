@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-en-light.webp" width="100%" alt="dsh-ar-collection, banner: à esquerda o título e as frases de valor; à direita a escada de cobrança de três degraus (lembrete / aviso / escalonamento) e os 4 clientes ordenados por prioridade, com valores, contagens e datas do exemplo quickstart, as_of 2026-06-30">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-tool-card-2026-12-13.png" width="100%" alt="dsh-ar-collection, cartão real de resultado da ferramenta: as chamadas collection_plan / collection_letters / collection_export expandidas na interface web do DeepSeek Harness, com os argumentos de entrada e a saída real">
 </picture>
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): a interface web do DeepSeek Harness renderizando o resultado de <code>collection_plan / collection_letters / collection_export</code> — a sessão é um fixture construído com a saída real da ferramenta e carregado pelo host, não um mockup.</sub>
 
 # dsh-ar-collection
 
@@ -321,7 +322,7 @@ node --test test/*.test.mjs
 node scripts/gate.mjs
 ```
 
-O diagrama de fluxo do README é gerado programaticamente por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) e pode ser reexecutado com segurança; `docs/assets/quickstart.png` é a captura de terminal real do `--check` e não é sobrescrita pelo script.
+O diagrama de fluxo do README é gerado programaticamente por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) e pode ser reexecutado com segurança; `docs/assets/quickstart.png` é a captura de terminal real do `--check` e não é sobrescrita pelo script. O hero agora é uma captura real do cartão de resultado, `docs/assets/dsh-ar-collection-tool-card-2026-12-13.png`, obtida da interface web do DSH dsh-v0.3.0-rc.1 ao renderizar a saída real da ferramenta; o banner antigo, o diagrama de fluxo e as imagens de demonstração gerados continuam em `docs/assets/` para links externos.
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `accounts-receivable`, `collections`, `dunning`, `receivables`, `finance`, `csv`, `perrylink`
 

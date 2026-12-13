@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.10] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-ar-collection-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool results are this plugin's genuine `collection_plan` / `collection_letters` / `collection_export` output (4 customers / 7 invoices, 1008000.00; remind 1 / notice 1 / escalate 2; four letter drafts and a 7-row CSV). `capture.json` and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors and assertions; the READMEs also gain the version line their lint requires. The generated flow diagram, old hero banner and demo images stay in `docs/assets/` for external deep links. No code/API change.
+
 ## [0.2.9] - 2026-12-13
 
 ### Changed

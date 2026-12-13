@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-zh-light.webp" width="100%" alt="dsh-ar-collection 横幅：左侧是标题与价值句，右侧是提醒 / 催告 / 升级三档催收阶梯和按优先级排好的 4 个客户；金额、张数与下次动作日期取自 quickstart 样例，as_of 2026-06-30">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-tool-card-2026-12-13.png" width="100%" alt="dsh-ar-collection 真实工具结果卡片：DeepSeek Harness Web UI 中 collection_plan / collection_letters / collection_export 工具调用展开后的输入参数与真实输出">
 </picture>
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：DeepSeek Harness Web UI 对 <code>collection_plan / collection_letters / collection_export</code> 工具结果的真实渲染——会话由本插件的真实工具输出构造为 fixture，再由宿主读取与渲染，不是示意图。</sub>
 
 # dsh-ar-collection
 
@@ -284,7 +285,7 @@ node --test test/*.test.mjs
 node scripts/gate.mjs
 ```
 
-配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow），可重复执行；`docs/assets/quickstart.png` 是 `--check` 的真实终端截图，不在脚本覆盖范围内。
+当前版本 `0.2.10`（与 `package.json` 一致）。hero 已换成真实工具结果卡片截图 `docs/assets/dsh-ar-collection-tool-card-2026-12-13.png`（DSH dsh-v0.3.0-rc.1 Web UI 对真实工具输出的渲染）；流程图与旧 hero 由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow），可重复执行；`docs/assets/quickstart.png` 是 `--check` 的真实终端截图，不在脚本覆盖范围内。
 
 Topics：`dsh`, `dsh-plugin`, `deepseek-harness`, `accounts-receivable`, `collections`, `dunning`, `receivables`, `finance`, `csv`, `perrylink`
 

@@ -12,5 +12,35 @@
     "log_sha256": "749f55cd3ace30e6f8ed41ced86ae23cb5aaceeb81039acc8516802c8a36473f",
     "image_sha256": "b3eee08a51606ef3c7f99335d4d4d78b08b30209bd23a0e6dcf4fe78bbd7b7dd",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-ar-collection-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-ar-collection real tool-result cards: collection_plan, collection_letters and collection_export rendered by the DeepSeek Harness Web UI; the expanded card is the collection plan",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the collection_plan / collection_letters / collection_export tool results from a fixture session built with the tools' real output; the expanded card is the plan (4 customers / 7 invoices, 1008000.00; remind 1 / notice 1 / escalate 2), followed by four Chinese letter drafts and the 7-row collection CSV. Not a mockup.",
+    "real": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T11:40:17Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures/toolview-ar-collection-20261213/session.v4.jsonl",
+    "session_id": "toolview-ar-collection-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node capture-real.mjs <token-url-file> toolview-ar-collection-20261213 collection_plan docs/assets/dsh-ar-collection-tool-card-2026-12-13.png capture-facts.json",
+    "selectors": {
+      "tool_card": "[data-tool=\"collection_plan\"]",
+      "card_state_ok": "[data-tool=\"collection_plan\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"collection_plan\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "locator([data-tool=\"collection_plan\"]) count == 1",
+      "card data-state == \"ok\"",
+      "card innerText contains \"collection_plan\"",
+      "three tool cards present: collection_plan, collection_letters, collection_export",
+      "collection_plan output contains \"4 customer(s) / 7 invoice(s), 1008000.00; remind 1 / notice 1 / escalate 2\"",
+      "final assistant reply lists the four priority-ranked customers"
+    ],
+    "image_sha256": "8556b655cd7fde87f71f7a42124612cfc0fcf879de2968ffe1d6534695c2d0af",
+    "image_bytes": 118017
   }
 ]

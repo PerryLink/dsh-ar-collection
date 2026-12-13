@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-hero-en-light.webp" width="100%" alt="dsh-ar-collection बैनर: बाईं ओर शीर्षक और मूल्य-पंक्तियाँ; दाईं ओर तीन-चरणीय वसूली सीढ़ी (रिमाइंडर / नोटिस / एस्केलेट) और प्राथमिकता क्रम में 4 ग्राहक, quickstart नमूने के आँकड़े और तिथियाँ, as_of 2026-06-30">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ar-collection/main/docs/assets/dsh-ar-collection-tool-card-2026-12-13.png" width="100%" alt="dsh-ar-collection वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में collection_plan / collection_letters / collection_export कॉल विस्तृत रूप में, इनपुट आर्गुमेंट और असली आउटपुट के साथ">
 </picture>
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): DeepSeek Harness Web UI द्वारा <code>collection_plan / collection_letters / collection_export</code> टूल परिणाम का वास्तविक रेंडरिंग — सत्र इस प्लगइन के असली टूल आउटपुट से बने fixture से बनाया गया है और होस्ट द्वारा लोड किया गया, कोई mockup नहीं।</sub>
 
 # dsh-ar-collection
 
@@ -319,7 +320,7 @@ node --test test/*.test.mjs
 node scripts/gate.mjs
 ```
 
-README फ़्लो डायग्राम [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) से प्रोग्रामेटिक रूप से बनता है और दोबारा चलाना सुरक्षित है; `docs/assets/quickstart.png` `--check` का असली टर्मिनल स्क्रीनशॉट है और स्क्रिप्ट उसे अधिलेखित नहीं करती।
+README फ़्लो डायग्राम [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) से प्रोग्रामेटिक रूप से बनता है और दोबारा चलाना सुरक्षित है; `docs/assets/quickstart.png` `--check` का असली टर्मिनल स्क्रीनशॉट है और स्क्रिप्ट उसे अधिलेखित नहीं करती। hero अब `docs/assets/dsh-ar-collection-tool-card-2026-12-13.png` की वास्तविक टूल-परिणाम कार्ड तस्वीर है, जो DSH dsh-v0.3.0-rc.1 Web UI द्वारा इस प्लगइन के असली आउटपुट के रेंडर के बाद ली गई; प्रोग्रामेटिक रूप से बने पुराने hero बैनर, फ़्लो डायग्राम व डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में रहते हैं।
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `accounts-receivable`, `collections`, `dunning`, `receivables`, `finance`, `csv`, `perrylink`
 
