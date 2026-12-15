@@ -103,3 +103,10 @@ test('a duplicate header key is rejected', () => {
     /E_COLLECTION_CSV_ROW.*出现了两次/,
   )
 })
+
+test('a contact-name column is not accepted as contact email', () => {
+  assert.throws(
+    () => ingestCollectionCsv(collectionCsv(ROWS, '客户,发票号,到期日,金额分,已收金额分,联系人')),
+    /E_COLLECTION_CSV_ROW.*表头缺少/,
+  )
+})

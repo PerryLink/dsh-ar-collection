@@ -83,7 +83,7 @@ const HEADER_ALIASES: Record<HeaderKey, string[]> = {
   due_date: ['due_date', 'duedate', '到期日', '到期日期'],
   amount_cents: ['amount_cents', 'amountcents', '金额分', '应收金额分'],
   paid_cents: ['paid_cents', 'paidcents', 'paid_amount_cents', 'received_cents', '已收金额分', '已收分'],
-  contact_email: ['contact_email', 'contactemail', 'email', '联系人邮箱', '邮箱', '联系人'],
+  contact_email: ['contact_email', 'contactemail', 'email', '联系人邮箱', '邮箱'],
 }
 
 const HEADER_ORDER: HeaderKey[] = [
@@ -419,7 +419,9 @@ export function buildCollectionPlan(dataset: ReceivableDataset, input: Collectio
     }
 
     if (planned.length === 0) {
-      if (!policy.includeSettled || settled.length === 0) continue
+      // A customer with open invoices still sits pre-ladder; never relabel it
+      // as fully settled just because another invoice of theirs is paid.
+      if (open.length > 0 || !policy.includeSettled || settled.length === 0) continue
       const settledDueDates = settled.map((invoice) => invoice.dueDate).sort(compareText)
       customers.push({
         priority: 0,

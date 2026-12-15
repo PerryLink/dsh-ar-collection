@@ -66,6 +66,22 @@ test('include_settled keeps settled invoice counts on a customer that is still c
   assert.equal(plan.totals.settled_customers, 0)
 })
 
+test('include_settled does not relabel a pre-ladder open customer as settled', async (t) => {
+  const dir = await makeTemp(t)
+  const file = await writeCollection(dir, 'pre-ladder-settled.csv', [
+    '甲公司,INV-1,2026-06-28,100000,0,a@example.com',
+    '甲公司,INV-2,2026-05-01,50000,50000,a@example.com',
+    '乙公司,INV-3,2026-05-01,100000,0,b@example.com',
+  ])
+  const plan = await toolMap(baseDir)['collection_plan'].execute(
+    { path: file, as_of: AS_OF, include_settled: true },
+    { callId: 'test' },
+  )
+  assert.deepEqual(plan.customers.map((customer) => customer.customer), ['乙公司'])
+  assert.equal(plan.totals.settled_customers, 0)
+  assert.equal(plan.totals.pre_ladder_invoices, 1)
+})
+
 test('a fully settled ledger is E_COLLECTION_EMPTY by default and a settled plan with include_settled', async (t) => {
   const dir = await makeTemp(t)
   const file = await writeCollection(dir, 'settled.csv', [

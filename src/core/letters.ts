@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto'
-import { writeFile } from 'node:fs/promises'
+import { readdir, rm, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import {
   paymentDeadline,
@@ -135,6 +135,16 @@ export async function writeCollectionLetters(
       sha256: createHash('sha256').update(text).digest('hex'),
       bytes: Buffer.byteLength(text, 'utf8'),
     })
+  }
+
+  // A rerun with fewer customers must not leave stale drafts from the previous
+  // run next to the current ones. Only our own `<prefix>-NN.txt` files are removed.
+  const written = new Set(letters.map((letter) => letter.filename))
+  const pattern = new RegExp(`^${prefix.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}-\\d{2}\\.txt$`)
+  for (const entry of await readdir(lettersDir, { withFileTypes: true })) {
+    if (entry.isFile() && pattern.test(entry.name) && !written.has(entry.name)) {
+      await rm(path.join(lettersDir, entry.name), { force: true })
+    }
   }
 
   return {

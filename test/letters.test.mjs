@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
-import { readFile } from 'node:fs/promises'
+import { readdir, readFile } from 'node:fs/promises'
 import path from 'node:path'
 import {
   AS_OF,
@@ -125,4 +125,20 @@ test('a fully settled ledger has no letter to generate', async (t) => {
       ),
     (error) => assertErrorCode(error, 'E_COLLECTION_EMPTY'),
   )
+})
+
+test('a rerun with fewer customers removes stale letter drafts from the previous run', async (t) => {
+  const dir = await makeTemp(t)
+  const baseDir = path.join(dir, 'store')
+  const tools = toolMap(baseDir)
+  const exec = { callId: 'letters' }
+  await tools['collection_letters'].execute({ path: samplePath, as_of: AS_OF }, exec)
+  const small = await writeCollection(dir, 'small.csv', [
+    '甲公司,INV-1,2026-05-01,100000,0,a@example.com',
+    '乙公司,INV-2,2026-05-01,200000,0,b@example.com',
+  ])
+  const result = await tools['collection_letters'].execute({ path: small, as_of: AS_OF }, exec)
+  assert.equal(result.letter_count, 2)
+  const files = (await readdir(path.join(baseDir, 'letters'))).filter((name) => /^letter-\d{2}\.txt$/.test(name)).sort()
+  assert.deepEqual(files, ['letter-01.txt', 'letter-02.txt'])
 })
