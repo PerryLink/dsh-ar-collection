@@ -8,7 +8,7 @@
 
 # dsh-ar-collection
 
-Versión actual `0.2.10`.
+Versión actual `0.2.11`.
 
 **Convierte un CSV de cuentas por cobrar en un plan de cobro priorizado, borradores de cartas de cobro en chino y un CSV con la lista de cobro — todo local, sin red y sin envíos.**
 
@@ -253,7 +253,7 @@ No. Lee el CSV indicado, escribe solo bajo las dos carpetas de `$DSH_HOME/dsh-ar
 
 ## Versión
 
-`0.2.10` · 85 pruebas pasan (`node --test test/*.test.mjs`).
+`0.2.11` · 85 pruebas pasan (`node --test test/*.test.mjs`).
 
 ## Códigos de error
 

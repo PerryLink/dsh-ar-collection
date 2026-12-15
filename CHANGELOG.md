@@ -2,9 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.11] - 2026-12-15
+
 ### Fixed
 
-- Docs: add the standard `current version` line right after the H1 in all five READMEs (`0.2.10`, matching `package.json`); sync the `## 版本` section value to `0.2.10`.
+- Release 0.2.11: current-version lines and version badges in all five READMEs now match `package.json` (0.2.11).
+- Security, correctness, documentation, and DSH 0.3.x compatibility fixes from the 2026-12-14 audit; peer dependencies and docs aligned to the 0.3 line.
 
 ## [0.2.10] - 2026-12-13
 
