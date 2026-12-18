@@ -8,13 +8,13 @@
 
 # dsh-ar-collection
 
-Versão atual `0.2.11`.
+Versão atual `0.2.12`.
 
 **Transforme um CSV de contas a receber em um plano de cobrança priorizado, rascunhos de cartas de cobrança em chinês e um CSV com a lista de cobrança — tudo local, sem rede e sem envios.**
 
 Um plugin de cobrança puramente local para o DeepSeek Harness: lê o CSV que você indica, aplica uma escada de lembretes de 7/15/30 dias e calcula quais faturas cobrar de cada cliente e quando; os rascunhos e as listas só são gravados na sua própria máquina.
 
-Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -253,7 +253,7 @@ Não. Lê o CSV indicado, grava apenas nas duas pastas sob `$DSH_HOME/dsh-ar-col
 
 ## Versão
 
-`0.2.11` · 85 testes passam (`node --test test/*.test.mjs`).
+`0.2.12` · 85 testes passam (`node --test test/*.test.mjs`).
 
 ## Códigos de erro
 

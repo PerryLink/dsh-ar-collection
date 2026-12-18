@@ -8,13 +8,13 @@
 
 # dsh-ar-collection
 
-当前版本 `0.2.11`。
+当前版本 `0.2.12`。
 
 **把应收明细变成按优先级排好的催收计划、中文催收函草稿和催收清单 CSV——全程本地，不联网、不发送。**
 
 面向 DeepSeek Harness 的纯本地应收账款催收插件：读你指定的 CSV，按 7/15/30 天提醒阶梯算清每个客户该催哪几票、什么时候催，草稿与清单只写在你自己的机器上。
 
-最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.4`（2026-12-18）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -223,7 +223,7 @@ node samples/quickstart/run.mjs --check
 
 ## 版本
 
-`0.2.11` · 85 项测试通过（`node --test test/*.test.mjs`）。
+`0.2.12` · 85 项测试通过（`node --test test/*.test.mjs`）。
 
 ## 错误码
 
@@ -287,7 +287,7 @@ node --test test/*.test.mjs
 node scripts/gate.mjs
 ```
 
-当前版本 `0.2.11`（与 `package.json` 一致）。hero 已换成真实工具结果卡片截图 `docs/assets/dsh-ar-collection-tool-card-2026-12-13.png`（DSH dsh-v0.3.0-rc.1 Web UI 对真实工具输出的渲染）；流程图与旧 hero 由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow），可重复执行；`docs/assets/quickstart.png` 是 `--check` 的真实终端截图，不在脚本覆盖范围内。
+当前版本 `0.2.12`（与 `package.json` 一致）。hero 已换成真实工具结果卡片截图 `docs/assets/dsh-ar-collection-tool-card-2026-12-13.png`（DSH dsh-v0.3.0-rc.1 Web UI 对真实工具输出的渲染）；流程图与旧 hero 由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow），可重复执行；`docs/assets/quickstart.png` 是 `--check` 的真实终端截图，不在脚本覆盖范围内。
 
 Topics：`dsh`, `dsh-plugin`, `deepseek-harness`, `accounts-receivable`, `collections`, `dunning`, `receivables`, `finance`, `csv`, `perrylink`
 
