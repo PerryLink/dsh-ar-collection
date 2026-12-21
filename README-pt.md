@@ -8,7 +8,7 @@
 
 # dsh-ar-collection
 
-Versão atual `0.2.13`.
+Versão atual `0.2.14`.
 
 **Transforme um CSV de contas a receber em um plano de cobrança priorizado, rascunhos de cartas de cobrança em chinês e um CSV com a lista de cobrança — tudo local, sem rede e sem envios.**
 
@@ -253,7 +253,7 @@ Não. Lê o CSV indicado, grava apenas nas duas pastas sob `$DSH_HOME/dsh-ar-col
 
 ## Versão
 
-`0.2.13` · 85 testes passam (`node --test test/*.test.mjs`).
+`0.2.14` · 85 testes passam (`node --test test/*.test.mjs`).
 
 ## Códigos de erro
 

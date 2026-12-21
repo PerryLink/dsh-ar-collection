@@ -8,7 +8,7 @@
 
 # dsh-ar-collection
 
-Current version `0.2.13`.
+Current version `0.2.14`.
 
 **Turn a receivables CSV into a prioritized collection plan, Chinese collection-letter drafts and a collection-list CSV — fully local, never online, never sent.**
 
@@ -253,7 +253,7 @@ No. It reads the named CSV, writes only under the two folders below `$DSH_HOME/d
 
 ## Version
 
-`0.2.13` · 85 tests pass (`node --test test/*.test.mjs`).
+`0.2.14` · 85 tests pass (`node --test test/*.test.mjs`).
 
 ## Errors
 
@@ -324,7 +324,7 @@ node --test test/*.test.mjs
 node scripts/gate.mjs
 ```
 
-Current version `0.2.13` (matches `package.json`). The hero is now a real tool-result-card screenshot, `docs/assets/dsh-ar-collection-tool-card-2026-12-13.png`, captured from the DSH dsh-v0.3.0-rc.1 Web UI rendering the plugin's genuine tool output; the flow diagram and the older hero are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) and are safe to re-run; `docs/assets/quickstart.png` is the real `--check` terminal screenshot and is not overwritten by the script.
+Current version `0.2.14` (matches `package.json`). The hero is now a real tool-result-card screenshot, `docs/assets/dsh-ar-collection-tool-card-2026-12-13.png`, captured from the DSH dsh-v0.3.0-rc.1 Web UI rendering the plugin's genuine tool output; the flow diagram and the older hero are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) and are safe to re-run; `docs/assets/quickstart.png` is the real `--check` terminal screenshot and is not overwritten by the script.
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `accounts-receivable`, `collections`, `dunning`, `receivables`, `finance`, `csv`, `perrylink`
 
