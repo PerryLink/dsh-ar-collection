@@ -9,7 +9,7 @@
 ![dsh-ar-collection tool result card in DeepSeek Harness Web UI](docs/assets/dsh-ar-collection-tool-card-2026-12-13.png)
 
 <!-- automd:compat -->
-DSH `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · Apache-2.0 · Zero runtime dependencies
+DSH `>=0.3.0-rc.4 <0.5.0-0` · Node `>=24.9.0 <25` · Apache-2.0 · Zero runtime dependencies
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -86,7 +86,7 @@ Generate a 7/15/30-day AR collection plan as of 2026-06-30, draft local Chinese 
 
 ## संगतता
 
-- **DeepSeek Harness**: `>=0.3.0-rc.4 <0.4.0-0`
+- **DeepSeek Harness**: `>=0.3.0-rc.4 <0.5.0-0`
 - **Node.js**: `>=24.9.0 <25` (शून्य रनटाइम निर्भरताएँ)
 - **Peer Dependencies**: `@deepseek-ai/cordis`, `@deepseek-ai/dsh-tools`
 
