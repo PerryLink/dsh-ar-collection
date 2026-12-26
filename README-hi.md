@@ -34,6 +34,8 @@ dsh plugin --profile <profile> add dsh-ar-collection
 
 ```sh
 dsh --profile <profile> --dump-config | grep dsh-ar-collection
+# Windows PowerShell
+dsh --profile <profile> --dump-config | Select-String dsh-ar-collection
 node samples/quickstart/run.mjs --check
 ```
 

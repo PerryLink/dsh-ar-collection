@@ -33,7 +33,10 @@ dsh plugin --profile <profile> add dsh-ar-collection
 2. Verify registration and run the golden quickstart fixture:
 
 ```sh
+# macOS / Linux
 dsh --profile <profile> --dump-config | grep dsh-ar-collection
+# Windows PowerShell
+dsh --profile <profile> --dump-config | Select-String dsh-ar-collection
 node samples/quickstart/run.mjs --check
 ```
 
