@@ -187,7 +187,7 @@ export function createTools(deps: ToolDeps) {
   const plan = defineTool({
     name: 'collection_plan',
     description:
-      'Build a per-customer receivables collection plan from a local CSV (customer, invoice_no, due_date, amount_cents, paid_cents, contact_email). Policy: reminder ladder days=[7,15,30], min_amount_cents and include_settled. Returns chased invoice/amount counts, stage (提醒/催告/升级), next action date and priority order. Read-only.',
+      'Build a per-customer receivables collection plan from a local CSV (customer, invoice_no, due_date, amount_cents, paid_cents, contact_email). Policy: reminder ladder days=[7,15,30]…',
     parameters: policyParameters,
     output: {
       schema: planSchema,
@@ -196,6 +196,7 @@ export function createTools(deps: ToolDeps) {
           `collection plan ${value.as_of}: ${value.totals.chase_customers} customer(s) / ${value.totals.chase_invoices} invoice(s), ${formatCents(value.totals.chase_amount_cents)}; remind ${value.totals.remind_customers} / notice ${value.totals.notice_customers} / escalate ${value.totals.escalate_customers}`,
         ),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       return toPlanReport(await loadPlan(args))
     },
@@ -204,7 +205,7 @@ export function createTools(deps: ToolDeps) {
   const letters = defineTool({
     name: 'collection_letters',
     description:
-      'Generate one Chinese collection-letter draft (.txt) per customer in the plan and save it under $DSH_HOME/dsh-ar-collection/letters. Each letter has a salutation, aging summary, invoice detail table, payment deadline and contact placeholders. Local only: never sends or uploads; no network.',
+      'Generate one Chinese collection-letter draft (.txt) per customer in the plan and save it under $DSH_HOME/dsh-ar-collection/letters. Each letter has a salutation, aging summary, invoice detail…',
     parameters: {
       ...policyParameters,
       filename_prefix: { type: 'string' as const },
@@ -236,7 +237,7 @@ export function createTools(deps: ToolDeps) {
   const exportTool = defineTool({
     name: 'collection_export',
     description:
-      'Write the collection list as CSV under $DSH_HOME/dsh-ar-collection/exports: columns 客户/票号/到期日/金额/阶梯/动作日期, one row per chased invoice in priority order. include_settled=true also appends settled invoices with stage 已结清. Returns path, sha256, bytes and row counts.',
+      'Write the collection list as CSV under $DSH_HOME/dsh-ar-collection/exports: columns 客户/票号/到期日/金额/阶梯/动作日期, one row per chased invoice in priority order. include_settled=true also appends settled…',
     parameters: {
       ...policyParameters,
       filename: { type: 'string' as const },
